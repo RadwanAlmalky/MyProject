@@ -1,1 +1,1 @@
-alert("7 Minutes before shutdown...");
+alert("Protect your data , we're not responsiple");
